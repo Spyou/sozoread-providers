@@ -1,73 +1,74 @@
 {
-  "generatedAt": "2026-12-20T16:55:15.763Z",
+  "generatedAt": "2026-12-20T21:09:32.680Z",
   "runner": "github-actions",
   "sources": {
     "freewebnovel": {
       "status": "degraded",
-      "latencyMs": 137,
+      "latencyMs": 99,
       "lastOkAt": "2026-07-02T08:56:43.710Z",
-      "lastCheckedAt": "2026-12-20T16:55:13.296Z",
-      "consecutiveFailures": 573,
+      "lastCheckedAt": "2026-12-20T21:09:19.798Z",
+      "consecutiveFailures": 574,
       "manifestVersion": "1.0.0",
       "reportedVersion": "1.0.0",
       "error": "search returned no results"
     },
     "mangakakalot": {
       "status": "degraded",
-      "latencyMs": 92,
+      "latencyMs": 65,
       "lastOkAt": "2026-09-09T10:51:06.426Z",
-      "lastCheckedAt": "2026-12-20T16:55:13.435Z",
-      "consecutiveFailures": 303,
+      "lastCheckedAt": "2026-12-20T21:09:19.898Z",
+      "consecutiveFailures": 304,
       "manifestVersion": "1.0.0",
       "reportedVersion": "1.0.0",
       "error": "search returned no results"
     },
     "mangakatana": {
       "status": "ok",
-      "latencyMs": 921,
-      "lastOkAt": "2026-12-20T16:55:13.528Z",
-      "lastCheckedAt": "2026-12-20T16:55:13.528Z",
+      "latencyMs": 1066,
+      "lastOkAt": "2026-12-20T21:09:19.964Z",
+      "lastCheckedAt": "2026-12-20T21:09:19.964Z",
       "consecutiveFailures": 0,
       "manifestVersion": "1.0.0",
       "reportedVersion": "1.0.0"
     },
     "mangapill": {
       "status": "ok",
-      "latencyMs": 480,
-      "lastOkAt": "2026-12-20T16:55:14.449Z",
-      "lastCheckedAt": "2026-12-20T16:55:14.449Z",
+      "latencyMs": 950,
+      "lastOkAt": "2026-12-20T21:09:21.031Z",
+      "lastCheckedAt": "2026-12-20T21:09:21.031Z",
       "consecutiveFailures": 0,
       "manifestVersion": "1.0.0",
       "reportedVersion": "1.0.0"
     },
     "novelbin": {
       "status": "degraded",
-      "latencyMs": 319,
+      "latencyMs": 281,
       "lastOkAt": "2026-06-25T14:33:45.821Z",
-      "lastCheckedAt": "2026-12-20T16:55:14.930Z",
-      "consecutiveFailures": 600,
+      "lastCheckedAt": "2026-12-20T21:09:21.982Z",
+      "consecutiveFailures": 601,
       "manifestVersion": "1.0.0",
       "reportedVersion": "1.0.0",
       "error": "search returned no results"
     },
     "weebcentral": {
       "status": "degraded",
-      "latencyMs": 64,
+      "latencyMs": 85,
       "lastOkAt": "2026-09-09T03:24:29.898Z",
-      "lastCheckedAt": "2026-12-20T16:55:15.250Z",
-      "consecutiveFailures": 304,
+      "lastCheckedAt": "2026-12-20T21:09:22.265Z",
+      "consecutiveFailures": 305,
       "manifestVersion": "1.0.3",
       "reportedVersion": "1.0.3",
       "error": "search returned no results"
     },
     "gutenberg": {
-      "status": "ok",
-      "latencyMs": 447,
+      "status": "broken-http",
+      "latencyMs": 10328,
       "lastOkAt": "2026-12-20T16:55:15.315Z",
-      "lastCheckedAt": "2026-12-20T16:55:15.315Z",
-      "consecutiveFailures": 0,
+      "lastCheckedAt": "2026-12-20T21:09:22.351Z",
+      "consecutiveFailures": 1,
       "manifestVersion": "1.0.2",
-      "reportedVersion": "1.0.2"
+      "reportedVersion": "1.0.2",
+      "error": "detail: HTTP 504"
     }
   }
 }
